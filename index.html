@@ -376,7 +376,7 @@ window.Motion = (() => {
     if (state !== 'idle') return;
     state = 'load';
     T.t = 0; W.t = 56; P.t = 1;
-    later(1.6, () => { const a = document.createElement('a'); a.href = './HighGround-14-Setup.exe'; a.download = 'HighGround-14-Setup.exe'; document.body.append(a); a.click(); a.remove(); state = 'done'; P.t = 0; W.t = 140; G.t = 1; D.t = 1; later(.15, () => { K.t = 1; }); sub.setAttribute('aria-label', 'Скачивание запущено'); });
+    later(1.6, () => { const a = document.createElement('a'); a.href = 'https://github.com/ccll228/HighGroundWebSite/releases/download/v1.4/HighGround-14-Setup.exe'; a.download = 'HighGround-14-Setup.exe'; document.body.append(a); a.click(); a.remove(); state = 'done'; P.t = 0; W.t = 140; G.t = 1; D.t = 1; later(.15, () => { K.t = 1; }); sub.setAttribute('aria-label', 'Скачивание запущено'); });
     later(3.6, () => { state = 'idle'; D.t = 0; G.t = 0; K.t = 0; W.t = 168; later(.12, () => { T.t = 1; }); sub.removeAttribute('aria-label'); });
   }
   sub.addEventListener('click', () => { userUntil = clock + 6; go(); });
